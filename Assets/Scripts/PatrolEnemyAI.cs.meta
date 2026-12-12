@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ae6fa0dcb3b088349abdb6c2ec4854dc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - pointA: {instanceID: 0}
+  - pointB: {instanceID: 0}
+  - hitEffectPrefab: {fileID: 3026734138526826269, guid: b98253edfac0f1b4b872b8750e169136, type: 3}
+  - enemyAnimator: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

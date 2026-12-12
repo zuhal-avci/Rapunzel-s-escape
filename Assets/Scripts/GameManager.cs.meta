@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c374a6180a04ea545ac2c78f13eb5eda
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - baslangicNoktasi: {instanceID: 0}
+  - doluKalpSprite: {fileID: 3466862104585524057, guid: 320e919af341196429c2ac72092fbb3c, type: 3}
+  - bosKalpSprite: {fileID: 5815701995248391609, guid: 320e919af341196429c2ac72092fbb3c, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: c70402533dd363840a797763184e168b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - catlakSprite: {fileID: -1474096449, guid: d0cf5f6b0fd728748b8974116797dfd3, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
